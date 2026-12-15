@@ -1,5 +1,6 @@
-[README..md](https://github.com/user-attachments/files/35385557/README.md)
 # White Dragon — лендинг для заказа чая
+
+[![Deploy static site](https://github.com/Potomych-to/white-dragon-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/Potomych-to/white-dragon-site/actions/workflows/deploy.yml)
 
 Одностраничный сайт (лендинг) интернет-магазина чая **White Dragon**. Весь код — HTML, CSS и JavaScript — находится в одном файле `white-dragon.html`, поэтому для запуска достаточно открыть его в браузере.
 
